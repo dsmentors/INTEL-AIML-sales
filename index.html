@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sales KT: AI and ML with Agentic AI Stack (INTEL-AIML)</title>
+<meta name="claude:search" content="Interactive sales knowledge-transfer guide for the Artificial Intelligence and Machine Learning with Agentic AI Stack program (INTEL-AIML). Salespeople pick a learner type, explore the 30 modules on a journey map, see how AI agents work, browse tools, advanced project ideas, careers, certificates and search quick answers. Internal sales reference, like a course playbook or battlecard.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+:root{--bg:#f5f8f6;--surf:#fff;--ink:#12241d;--mute:#51655c;--line:#d6e2dc;--brand:#12634a;--brand-ink:#fff;--tint:#e3f1ea;--hi:#f2b233;--hi-ink:#3b2a00;
+--hd:'Bricolage Grotesque','Trebuchet MS',sans-serif;--bd:'Source Sans 3','Segoe UI',Arial,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1914;--surf:#14261f;--ink:#e6f1ec;--mute:#9db3a9;--line:#274136;--brand:#3fbf8d;--brand-ink:#062a1d;--tint:#1a3329;--hi:#f2b233;--hi-ink:#2b1e00;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1914;--surf:#14261f;--ink:#e6f1ec;--mute:#9db3a9;--line:#274136;--brand:#3fbf8d;--brand-ink:#062a1d;--tint:#1a3329;--hi:#f2b233;--hi-ink:#2b1e00;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--bd)}
+h1,h2,h3{font-family:var(--hd);line-height:1.15;margin:0}
+h2{font-size:1.7rem;margin-bottom:.4rem}
+p{margin:.3rem 0}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px}
+nav{position:sticky;top:0;z-index:10;background:var(--surf);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:8px;padding-bottom:8px;align-items:center}
+nav button{white-space:nowrap}
+button{font:inherit;cursor:pointer;color:inherit}
+.nb{background:none;border:0;padding:6px 12px;border-radius:99px;color:var(--mute);font-weight:600}
+.nb:hover{background:var(--tint);color:var(--ink)}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+header.hero{background:var(--brand);color:var(--brand-ink);padding:44px 0 36px}
+.hero h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;max-width:15em}
+.hero p.sub{max-width:40em;font-size:1.1rem;margin-top:12px;opacity:.92}
+.tag{display:inline-block;background:var(--hi);color:var(--hi-ink);font-weight:600;border-radius:6px;padding:2px 10px;font-size:.85rem;margin-bottom:12px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:26px}
+.fact{background:rgba(255,255,255,.14);border-radius:10px;padding:12px 14px}
+.fact b{display:block;font:800 1.7rem var(--hd)}
+section{padding:34px 0 6px}
+.lead{color:var(--mute);margin-bottom:16px}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.tab{border:1px solid var(--line);background:var(--surf);border-radius:99px;padding:7px 15px;font-weight:600}
+.tab[aria-pressed="true"]{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+.pitch{display:grid;gap:14px;grid-template-columns:1.3fr 1fr}
+@media(max-width:760px){.pitch{grid-template-columns:1fr}}
+.say{border-left:5px solid var(--hi);background:var(--tint);padding:14px 16px;border-radius:0 10px 10px 0;font-size:1.05rem}
+.cp{margin-top:10px;background:var(--brand);color:var(--brand-ink);border:0;border-radius:8px;padding:7px 14px;font-weight:600}
+ul.tick{list-style:none;padding:0;margin:8px 0 0}
+ul.tick li{padding:3px 0 3px 24px;position:relative}
+ul.tick li:before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:700}
+details{background:var(--surf);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+summary{cursor:pointer;padding:13px 18px;font:600 1.08rem var(--hd);list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::after{content:"+";font-size:1.3rem;color:var(--brand)}
+details[open] summary::after{content:"–"}
+details .in{padding:0 18px 14px}
+.mod{display:flex;gap:12px;padding:8px 0;border-top:1px solid var(--line)}
+.mod i{font:normal 800 1rem var(--hd);color:var(--brand);min-width:2ch}
+.chip{display:inline-block;background:var(--tint);border-radius:8px;padding:4px 11px;margin:3px 4px 3px 0;font-size:.95rem}
+.chip.on{background:var(--hi);color:var(--hi-ink)}
+.card h3{font-size:1.1rem;margin-bottom:4px}
+.card small{color:var(--mute)}
+input[type=search]{width:100%;padding:11px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surf);color:var(--ink);font:inherit;margin-bottom:12px}
+.qa p.a{color:var(--mute)}
+.note{background:var(--tint);border-radius:10px;padding:10px 14px;font-size:.95rem;margin-top:12px}
+footer{margin:36px 0 24px;color:var(--mute);font-size:.9rem;text-align:center}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 16px;border-radius:99px;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+h2:after{content:"";display:block;width:70px;height:5px;border-radius:3px;margin-top:6px;background:linear-gradient(90deg,#f0644a,#f2b233,#2fb67c,#2aa3f2,#9b82f8)}
+.fact{color:#12241d}.fact:nth-child(1){background:#ffb09f}.fact:nth-child(2){background:#f7c948}.fact:nth-child(3){background:#8fe0bd}.fact:nth-child(4){background:#7cc6fa}.fact:nth-child(5){background:#c4b5fd}.fact:nth-child(6){background:#ffb3d1}
+.tr{border-left:6px solid var(--c)}.tr .mod i{color:var(--c)}
+.pc{border-top:5px solid var(--c);transition:transform .15s}.pc:hover{transform:translateY(-3px)}
+.chip.k1{background:color-mix(in srgb,#2aa3f2 22%,var(--surf));border:1px solid #2aa3f2}.chip.k2{background:color-mix(in srgb,#f2b233 28%,var(--surf));border:1px solid #f2b233}.chip.k3{background:color-mix(in srgb,#2fb67c 24%,var(--surf));border:1px solid #2fb67c}
+#rsvg{width:100%;height:auto;display:block;color:var(--ink)}
+.nd{cursor:pointer;transition:transform .15s}.nd:hover circle{stroke:var(--ink);stroke-width:3}.nd.sel circle{stroke:var(--ink);stroke-width:5}
+#me{transition:transform .6s ease}
+#rflow{display:flex;gap:6px;flex-wrap:wrap}
+.rs{border:2px solid var(--c);background:color-mix(in srgb,var(--c) 14%,var(--surf));border-radius:14px;padding:12px 10px;min-width:112px;flex:1;text-align:center;font-weight:600;transition:transform .2s}
+.rs b{display:block;font-size:1.8rem}
+.rs[aria-pressed="true"]{background:var(--c);color:#12241d;transform:translateY(-5px)}
+.ar{align-self:center;color:var(--mute);font-size:1.4rem}
+@media(max-width:700px){.ar{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="wrap" id="nav"></div></nav>
+<header class="hero"><div class="wrap">
+<span class="tag">Sales reference, internal use only</span>
+<h1>AI and Machine Learning with Advanced Agentic AI Stack</h1>
+<p class="sub">Everything you need on one page to explain, position and answer questions on the INTEL-AIML program, a 7 to 8 month AI Engineering course from HCL GUVI.</p>
+<div class="facts" id="facts"></div>
+</div></header>
+
+<main class="wrap">
+<section id="pitch"><h2>Who the program is for</h2>
+<p class="lead">Pick a learner type to see how the AI and Agentic AI program fits them, with the key details that matter.</p>
+<div class="tabs" id="ptabs" role="group" aria-label="Learner type"></div>
+<div class="pitch"><div class="card"><h3 id="pt"></h3><div class="say" id="ps"></div><button class="cp" id="pcopy">Copy summary</button><h3 style="margin-top:16px">Key details</h3><ul class="tick" id="pp"></ul></div>
+<div class="card"><h3>See also</h3><div id="pshow"></div></div></div></section>
+
+<section id="road"><h2>The learning journey</h2>
+<p class="lead">Tap a stage to see what a learner can do by then. Handy to draw on a call or screen share.</p>
+<div class="card" style="padding:8px"><svg id="rsvg" viewBox="0 0 850 230" role="img" aria-label="Five-stage learning journey from Foundation to Advanced Agentic AI"></svg></div>
+<div class="card" id="rinfo" style="margin-top:12px"></div></section>
+
+<section id="curr"><h2>Curriculum: 30 modules</h2>
+<p class="lead">Five tracks that take a learner from Python basics to multi-agent systems and LLMOps. No prior AI experience is required.</p>
+<div id="tracks"></div></section>
+
+<section id="tools"><h2>Tools and tech stack</h2>
+<p class="lead">Filter by area. The GenAI stack is the strongest hook right now.</p>
+<div class="tabs" id="ttabs" role="group" aria-label="Tool area"></div><div class="card" id="tlist"></div></section>
+
+<section id="rag"><h2>How an AI agent works</h2>
+<p class="lead">Agentic AI is the headline of this program. Tap each step to explain it in plain words, or play the demo.</p>
+<div id="rflow"></div>
+<div style="margin:12px 0"><button class="cp" id="rplay">▶ Play demo</button></div>
+<div class="card" id="rinfo2"></div></section>
+
+<section id="proj"><h2>Advanced projects and industries</h2>
+<p class="lead">Learners build a portfolio and GitHub profile that recruiters can review.</p>
+
+<div class="note" id="anote" style="margin:0 0 14px">Advanced projects are ideas that extend the course tools for strong learners. They are not listed in the brochure, so present them as stretch goals. Difficulty and time are rough estimates for a motivated learner.</div><div class="grid" id="projs"></div>
+<h3 style="margin:22px 0 10px">Industry use cases</h3><div class="grid" id="inds"></div></section>
+
+<section id="jobs"><h2>Career outcomes</h2>
+<p class="lead">Roles the program prepares learners for. Do not promise placements or salaries.</p>
+<div class="tabs" id="jtabs" role="group" aria-label="Career level"></div><div class="card" id="jlist"></div></section>
+
+<section id="certs"><h2>Certificates</h2>
+<p class="lead">The brochure promises 3 recognised certificates but names only two.</p>
+<div class="grid" id="cl"></div></section>
+
+<section id="faq"><h2>Quick answers</h2>
+<p class="lead">Search the questions prospects ask most. Answers come only from the brochure.</p>
+<input type="search" id="fq" placeholder="Search, for example: language, beginner, certificate" aria-label="Search quick answers">
+<div id="fl" class="qa"></div></section>
+</main>
+<footer>Built from the course one-pager. For internal sales use only. Verify fees, batch dates and offers with the program team.</footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+var $=function(i){return document.getElementById(i)};
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
+function toast(m){var t=$('toast');t.textContent=m;t.classList.add('show');setTimeout(function(){t.classList.remove('show')},1600)}
+function tabs(box,items,fn,start){var cur=start||0;function draw(){box.innerHTML='';items.forEach(function(n,i){var b=el('button','tab',n);b.setAttribute('aria-pressed',i===cur);b.onclick=function(){cur=i;draw();fn(i)};box.appendChild(b)})}draw();fn(cur)}
+
+var NAV=[['pitch','Overview'],['road','Learning journey'],['curr','Curriculum'],['tools','Tools'],['rag','How agents work'],['proj','Projects'],['jobs','Careers'],['certs','Certificates'],['faq','Quick answers']];
+NAV.forEach(function(n){var b=el('button','nb',n[1]);b.onclick=function(){$(n[0]).scrollIntoView({behavior:'smooth'})};$('nav').appendChild(b)});
+[['150+','hours of learning'],['30','modules'],['10','real-time projects'],['7 to 8','months'],['Weekend','2.5 hours a day'],['English','only, for now']].forEach(function(f){$('facts').appendChild(el('div','fact','<b>'+f[0]+'</b>'+f[1]))});
+
+var P=[
+{n:'Freshers',say:'You do not need any AI background. Over 7 to 8 months you go from Python and data basics to ML, LLMs and autonomous AI agents, with industry-led mentorship and a project portfolio.',pts:['No prior AI experience required','Starts with AI landscape, Python, SQL and Pandas','10 real-time projects for the portfolio and GitHub','Industry-led mentorship'],show:['Modules 01 to 06','Entry-level roles','Journey map']},
+{n:'Software developers',say:'You already code. This moves you into AI, ML, Generative AI and Agentic AI development: RAG, multi-agent systems, MCP, APIs and LLMOps.',pts:['LangGraph, CrewAI, AutoGen and MCP','API development, Docker, Kubernetes and LangSmith','Enterprise RAG and production retrieval systems','Roles such as Agentic AI Developer and LLM Engineer'],show:['Modules 17 to 30','Agentic AI tools','Advanced projects']},
+{n:'Data scientists and analysts',say:'You know data. This expands you into LLM engineering, fine-tuning, agentic systems and enterprise AI.',pts:['LLM engineering and fine-tuning','Multi-agent systems and workflow automation','Deployment on AWS, GCP or Azure','Roles such as Generative AI Engineer'],show:['Modules 23 to 30','Tools stack','Career roles']},
+{n:'Working professionals',say:'Future-proof your career with advanced AI and automation skills, in weekend sessions of 2.5 hours a day.',pts:['Weekend batch, 2.5 hours a day','Hands-on agents, RAG and automation','Portfolio projects you can show employers','Entry to advanced AI roles'],show:['Batch timing','Career roles','Certificates']},
+{n:'Entrepreneurs and builders',say:'Use AI agents and intelligent automation to build next-generation products, from RAG assistants to automated workflows.',pts:['Build agents that plan, use tools and remember','Workflow automation with n8n and Flowise','Enterprise chatbot and RAG platform skills','Multimodal AI for text, images, audio and video'],show:['How agents work','Industries','Workflow modules']}];
+function pitch(i){var p=P[i];$('pt').textContent='For: '+p.n;$('ps').textContent=p.say;$('pp').innerHTML=p.pts.map(function(x){return'<li>'+x+'</li>'}).join('');$('pshow').innerHTML=p.show.map(function(x){return'<span class="chip">'+x+'</span>'}).join('');$('pcopy').onclick=function(){var t=p.say+'\n\n'+p.pts.map(function(x){return'- '+x}).join('\n');try{navigator.clipboard.writeText(t).then(function(){toast('Summary copied')},function(){toast('Copy blocked, select the text instead')})}catch(e){toast('Copy blocked, select the text instead')}}}
+tabs($('ptabs'),P.map(function(p){return p.n}),pitch);
+
+var T=[['Foundation','Modules 01 to 06',['AI Landscape and Current Trends','Python Programming','SQL and Data Warehousing','Pandas for Data Handling','Data Visualization using Python','Data Cleaning and Transformation'],'Sell it as: the base that makes beginners safe to start.'],
+['Machine Learning','Modules 07 to 10',['Classical Machine Learning','Neural Networks Foundations','Deep Learning Core','Deep Learning with PyTorch/TensorFlow'],'Sell it as: from classic models to neural networks.'],
+['AI Specializations','Modules 11 to 16',['Computer Vision (CNN)','NLP with Neural Networks','Transformer Models','Introduction to LLMs','Prompt Engineering','RAG Systems'],'Sell it as: vision, language and RAG in one track.'],
+['Production AI','Modules 17 to 22',['API Development','MLOps and Deployment','AI System Design','AI Agents','Multimodal AI','Responsible AI'],'Sell it as: shipping AI as real, responsible products.'],
+['Advanced Agentic AI','Modules 23 to 30',['LLM Engineering and Fine-Tuning','Production Retrieval Systems','Deep Agentic Systems','Multi-Agent Systems','MCP and Tooling','Workflow Automation','Optimization and Adaptive Learning','LLMOps and Deployment at Scale'],'Sell it as: the standout track, with agents, MCP and LLMOps.']];
+var n=1,CL=['#2fb67c','#f0644a','#9b82f8','#2aa3f2','#f2b233'],PAL=['#f0644a','#9b82f8','#2aa3f2','#f2b233','#2fb67c'];
+T.forEach(function(t,k){var d=el('details','tr');d.style.setProperty('--c',CL[k]);if(!k)d.open=true;var h='<summary><span>'+t[0]+' <small style="font-weight:400;color:var(--mute)">'+t[1]+'</small></span></summary><div class="in">';t[2].forEach(function(m){h+='<div class="mod"><i>'+(n<10?'0'+n:n)+'</i><span>'+m+'</span></div>';n++});h+='<div class="note">'+t[3]+'</div></div>';d.innerHTML=h;$('tracks').appendChild(d)});
+
+var TG=[['AI and ML','k1',['Python','NumPy','Pandas','Scikit-Learn','TensorFlow','PyTorch','XGBoost','LightGBM']],['NLP and Vision','k1',['Hugging Face Transformers','NLTK','SpaCy','OpenCV','YOLO','Roboflow']],['GenAI and Agentic','k2',['OpenAI APIs','Google Gemini','Claude','LangChain','LlamaIndex','LangGraph','CrewAI','AutoGen','MCP','Flowise','n8n']],['Vector databases','k2',['FAISS','Pinecone','Weaviate','ChromaDB']],['Deployment and cloud','k3',['FastAPI','Docker','Kubernetes','MLflow','LangSmith','AWS','GCP','Azure']]];
+tabs($('ttabs'),['All'].concat(TG.map(function(g){return g[0]})),function(i){var h='';TG.forEach(function(g,j){if(!i||i===j+1)g[2].forEach(function(x){h+='<span class="chip '+g[1]+'">'+x+'</span>'})});$('tlist').innerHTML=h+'<p class="lead" style="margin-top:10px"><small>Blue is AI, ML, NLP and vision. Amber is GenAI, agents and retrieval. Green is deployment.</small></p>'});
+
+var AP=[['Autonomous Sales Copilot','Lead-qualification agents that research prospects, score them and draft outreach for human review.',['LangGraph','CrewAI','Claude','n8n'],'Builds on Multi-Agent Research and Adaptive Workflow Automation'],
+['Self-monitoring LLMOps Pipeline','Deploy an LLM app, trace every call, track quality over time and roll back on regressions.',['LangSmith','MLflow','Docker','Kubernetes'],'Builds on the End-to-End LLMOps Deployment Project'],
+['Multimodal Clinical Document Assistant','Reads scanned reports and images, then answers questions with sources.',['Google Gemini','Claude','ChromaDB','FastAPI'],'Builds on the Enterprise Multimodal Knowledge Assistant'],
+['MCP Tool Hub for Agents','One service that exposes company tools to many agents through the Model Context Protocol.',['MCP','FastAPI','LangGraph','Docker'],'Builds on the MCP and Tooling module'],
+['Financial Copilot with Fraud Alerts','Forecasts, flags anomalies and explains them in plain language to analysts.',['XGBoost','LightGBM','LlamaIndex','Pinecone'],'Builds on Time Series Forecasting and Enterprise RAG'],
+['Domain LLM Fine-tuning Lab','Fine-tune a small model on domain data and compare it with a base model using an evaluation dashboard.',['Hugging Face Transformers','PyTorch','LangSmith','MLflow'],'Builds on LLM Engineering and Fine-Tuning'],
+['Retail Vision and Recommendation Assistant','Detect products in photos and recommend similar items through a chat assistant.',['YOLO','Roboflow','OpenCV','FAISS'],'Builds on Visual Intelligence and Recommendation Engine'],
+['Memory-powered Support Agent','A support agent that remembers each customer and hands tough cases to a human.',['LangChain','Weaviate','AutoGen','n8n'],'Builds on the Conversational AI Assistant with Memory']];
+var LV=[[3,'about 4 weeks'],[3,'about 3 to 4 weeks'],[2,'about 3 weeks'],[2,'about 2 to 3 weeks'],[2,'about 3 weeks'],[3,'about 3 to 4 weeks'],[2,'about 3 weeks'],[1,'about 2 weeks']],LN=['','Intermediate','Advanced','Expert'];
+function dots(a){return'<span style="color:#f2b233;letter-spacing:2px;font-size:1.1rem" aria-hidden="true">'+'\u25cf'.repeat(a[0])+'\u25cb'.repeat(3-a[0])+'</span> <small>'+LN[a[0]]+', '+a[1]+'</small>'}
+AP.forEach(function(p,k){var c=el('div','card pc','<small style="font-weight:600;color:var(--mute)">Advanced idea</small><h3>'+p[0]+'</h3><small>'+p[1]+'</small><div style="margin:8px 0">'+p[2].map(function(t){return'<span class="chip k1">'+t+'</span>'}).join('')+'</div><small><b>'+p[3]+'</b></small><p style="margin-top:8px">'+dots(LV[k])+'</p>');c.style.setProperty('--c',PAL[k%5]);$('projs').appendChild(c)});
+[['🛒 Retail and E-Commerce AI','Recommendation engines, AI shopping assistants, customer intelligence and demand forecasting.'],['💰 Financial AI','Fraud detection, risk models, financial copilots and decision support.'],['🏥 Healthcare AI','Medical document intelligence, multimodal assistants, disease prediction and clinical AI.'],['📈 Marketing Intelligence','Customer analytics, sentiment analysis, campaign optimisation and content assistants.'],['🚀 Sales Intelligence','AI sales copilots, revenue forecasting, lead qualification agents and engagement automation.'],['🏭 Enterprise Automation','Autonomous workflows that analyse documents, trigger actions and coordinate tasks.'],['🤖 Generative AI Applications','Enterprise chatbots, document intelligence, AI assistants and RAG knowledge platforms.'],['🧠 Agentic AI Systems','Agents that plan, reason, keep memory, use tools and run multi-step tasks.'],['🌐 Multimodal AI Solutions','Systems that understand text, images, audio, video and documents.']].forEach(function(p,i){var c=el('div','card pc','<h3>'+p[0]+'</h3><small>'+p[1]+'</small>');c.style.setProperty('--c',PAL[(i+2)%5]);$('inds').appendChild(c)});
+
+var J={'Entry level':['AI Engineer','Machine Learning Engineer','GenAI Developer','AI Application Developer','Junior Data Scientist'],'Mid level':['Machine Learning Engineer','Generative AI Engineer','LLM Engineer','NLP Engineer','Computer Vision Engineer','Agentic AI Developer','AI Solutions Engineer'],'Advanced':['Senior AI Engineer','Lead Machine Learning Engineer','GenAI Architect','Agentic AI Architect','LLMOps Engineer','AI Platform Engineer','AI Solutions Architect','Head of AI Engineering','Director of Artificial Intelligence']};
+var jk=Object.keys(J);tabs($('jtabs'),jk,function(i){$('jlist').innerHTML=J[jk[i]].map(function(x){return'<span class="chip">'+x+'</span>'}).join('')+'<p class="lead" style="margin-top:10px"><small>These are career paths the program prepares for, not guaranteed outcomes.</small></p>'});
+[['HCL GUVI / Intel Certificate','Industry-recognised, from the HCL and GUVI platform.'],['NSDC Certificate','National Skill Development Corporation. Government-backed certification.'],['Third certificate','The brochure says 3 certificates but names only two. Confirm the third with the program team.']].forEach(function(c){$('cl').appendChild(el('div','card','<h3>🎓 '+c[0]+'</h3><small>'+c[1]+'</small>'))});
+
+var Q=[['Do I need prior AI or coding experience?','No. The program starts with the AI landscape, Python, SQL and Pandas.'],['How long is the program?','7 to 8 months, 150+ hours, 30 modules and 10 real-time projects.'],['What are the batch timings?','Weekend batch only in the brochure: 2.5 hours a day for 7 to 8 months.'],['Which language is it taught in?','English only.'],['Which certificates will I get?','3 recognised certificates. The brochure names HCL GUVI / Intel and NSDC.'],['What is Agentic AI?','AI agents that plan, reason, remember, use tools and carry out multi-step tasks, alone or in teams.'],['Which agent tools are covered?','LangChain, LlamaIndex, LangGraph, CrewAI, AutoGen, MCP, Flowise and n8n, plus OpenAI, Gemini and Claude models.'],['Will I learn RAG and vector databases?','Yes. RAG systems and production retrieval, with FAISS, Pinecone, Weaviate and ChromaDB.'],['Will I learn deployment?','Yes. FastAPI, Docker, Kubernetes, MLflow, LangSmith, and AWS, GCP or Azure, with LLMOps at scale.'],['Is there mentorship?','Yes, industry-led mentorship.'],['Who is it for?','Freshers, software developers, data scientists and analysts, working professionals, entrepreneurs and anyone interested in AI.'],['Can you guarantee a job or salary?','The brochure makes no placement or salary promise. Describe the roles it prepares for and check placement terms with the program team.'],['What is the fee or next batch date?','Not in the brochure. Check with the program team.']];
+function faq(q){q=q.toLowerCase();var r=Q.filter(function(x){return(x[0]+' '+x[1]).toLowerCase().indexOf(q)>-1});$('fl').innerHTML=r.length?'':'<div class="card">No match. Try another word, or ask the program team.</div>';r.forEach(function(x){var d=el('details');d.innerHTML='<summary>'+x[0]+'</summary><div class="in qa"><p>'+x[1]+'</p></div>';if(q)d.open=true;$('fl').appendChild(d)})}
+$('fq').oninput=function(){faq(this.value)};faq('');
+
+var ST=[['#2fb67c','🐍','Handle, clean and visualise data with Python, SQL and Pandas.','Starts the portfolio and GitHub profile'],['#f0644a','📊','Train classical ML models and neural networks.','Recommendation Engine, Time Series Forecasting and Anomaly Detection'],['#9b82f8','🧠','Build vision, language and RAG systems with transformers and LLMs.','Visual Intelligence, Document Intelligence, Enterprise RAG Platform'],['#2aa3f2','🚀','Ship AI behind APIs with MLOps, system design and responsible AI.','Conversational AI Assistant with Memory, Multimodal Knowledge Assistant'],['#f2b233','🤖','Design multi-agent systems with MCP, workflows and LLMOps at scale.','Multi-Agent Research, Adaptive Workflow Automation, End-to-End LLMOps']];
+(function(){var X=[[70,150],[225,70],[380,150],[535,70],[690,150]],h='<path d="M70 150 Q147 70 225 70 T380 150 T535 70 T690 150 T790 80" fill="none" stroke="var(--mute)" opacity=".55" stroke-width="7" stroke-linecap="round" stroke-dasharray="1 15"/>';
+X.forEach(function(p,i){h+='<g class="nd" tabindex="0" role="button" data-i="'+i+'" aria-label="Stage '+(i+1)+': '+T[i][0]+'" transform="translate('+p[0]+','+p[1]+')"><circle r="32" fill="'+ST[i][0]+'"/><text y="10" text-anchor="middle" font-size="28">'+ST[i][1]+'</text><text y="60" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">'+T[i][0]+'</text></g>'});
+h+='<text x="790" y="82" text-anchor="middle" font-size="32">🎯</text><text x="790" y="116" text-anchor="middle" font-size="14" font-weight="600" fill="currentColor">Industry-ready</text><g id="me"><text text-anchor="middle" font-size="26">🧑‍🎓</text></g>';
+var s=$('rsvg');s.innerHTML=h;
+function sel(i){var c=ST[i],t=T[i];[].forEach.call(s.querySelectorAll('.nd'),function(g,j){g.classList.toggle('sel',j===i)});$('me').style.transform='translate('+(X[i][0]+34)+'px,'+(X[i][1]-34)+'px)';var r=$('rinfo');r.style.borderLeft='6px solid '+c[0];r.innerHTML='<h3>'+c[1]+' Stage '+(i+1)+': '+t[0]+' <small>'+t[1]+'</small></h3><div style="margin:8px 0">'+t[2].map(function(m){return'<span class="chip">'+m+'</span>'}).join('')+'</div><p><b>By the end:</b> '+c[2]+'</p><p><b>Projects that fit:</b> '+c[3]+'</p>'}
+[].forEach.call(s.querySelectorAll('.nd'),function(g){var i=+g.getAttribute('data-i');g.onclick=function(){sel(i)};g.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();sel(i)}}});sel(0)})();
+
+var R=[['🎯','Goal','#f2b233','The user or a trigger gives the agent a goal, such as preparing a weekly competitor report.','Like briefing a new team member.','Prompt Engineering, OpenAI APIs, Claude, Gemini'],['🧭','Plan and reason','#f0644a','The agent breaks the goal into steps and decides what to do first, using an LLM to reason.','Like a project manager writing the task list.','LangGraph, LangChain'],['🛠️','Use tools','#9b82f8','It calls tools such as search, databases, APIs and files, often through MCP, the Model Context Protocol.','Like an employee opening the right apps.','MCP, APIs, vector databases, n8n'],['🧠','Remember','#2aa3f2','It keeps memory of what it has done and learned, so later steps build on earlier ones.','Like keeping meeting notes.','Memory systems, FAISS, ChromaDB'],['🤝','Collaborate and deliver','#2fb67c','Several agents can share the work and check each other, then hand back a finished result, with a human review where needed.','Like a small team: researcher, reviewer and writer.','CrewAI, AutoGen, LangSmith']];
+function rs(i){var r=R[i];[].forEach.call($('rflow').querySelectorAll('.rs'),function(b,j){b.setAttribute('aria-pressed',j===i)});var c=$('rinfo2');c.style.borderLeft='6px solid '+r[2];c.innerHTML='<h3>'+r[0]+' '+r[1]+'</h3><p>'+r[3]+'</p><p><b>Say it like this:</b> '+r[4]+'</p><p><b>Learners use:</b> '+r[5]+'</p>'}
+R.forEach(function(r,i){if(i){$('rflow').appendChild(el('span','ar','\u279c'))}var b=el('button','rs','<b>'+r[0]+'</b>'+r[1]);b.style.setProperty('--c',r[2]);b.setAttribute('aria-pressed',false);b.onclick=function(){rs(i)};$('rflow').appendChild(b)});rs(0);
+var pl=null;$('rplay').onclick=function(){if(pl){clearInterval(pl);pl=null;this.textContent='\u25b6 Play demo';return}var b=this,i=0;b.textContent='\u23f8 Stop';rs(0);pl=setInterval(function(){i=(i+1)%R.length;rs(i)},1800)};
+</script>
+</body>
+</html>
